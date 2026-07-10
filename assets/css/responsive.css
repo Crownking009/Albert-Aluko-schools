@@ -1,0 +1,174 @@
+/* =====================================================
+   CRENOVA STUDIO
+   SCHOOL ERP DISCOVERY PORTAL
+
+   RESPONSIVE DESIGN
+===================================================== */
+
+@media (max-width: 1200px) {
+    :root {
+        --heading-xl: 48px;
+        --heading-lg: 36px;
+    }
+
+    .feature-grid,
+    .benefit-grid,
+    .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero-grid,
+    .statement-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 991px) {
+    .site-header {
+        padding-top: 14px;
+    }
+
+    .header-shell,
+    .wizard-shell,
+    .glass-panel {
+        border-radius: 22px;
+    }
+
+    .hero-grid,
+    .statement-grid,
+    .feature-grid,
+    .benefit-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-section,
+    .statement-section,
+    .insight-section,
+    .benefits-section,
+    .assessment-section {
+        padding-bottom: 64px;
+    }
+
+    .trust-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .stat-strip {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .privacy-callout {
+        grid-template-columns: 1fr;
+    }
+
+    .step-indicator {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 767px) {
+    :root {
+        --heading-xl: 34px;
+        --heading-lg: 28px;
+        --heading-md: 24px;
+        --space-xxl: 50px;
+    }
+
+    body {
+        font-size: 15px;
+    }
+
+    .container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .brand-lockup {
+        gap: 10px;
+    }
+
+    .brand-mark,
+    .footer-logo {
+        height: 44px;
+    }
+
+    .brand-copy strong {
+        font-size: 15px;
+    }
+
+    .brand-copy span {
+        font-size: 12px;
+    }
+
+    .hero-section {
+        padding-top: 24px;
+    }
+
+    .hero-copy h1 {
+        max-width: none;
+    }
+
+    .hero-actions,
+    .cta-band,
+    .wizard-topbar {
+        align-items: stretch;
+    }
+
+    .hero-actions .btn,
+    .cta-band .btn,
+    .step-buttons .btn,
+    .step-buttons a {
+        width: 100%;
+    }
+
+    .trust-grid,
+    .stat-strip,
+    .feature-grid,
+    .benefit-grid,
+    .footer-grid,
+    .grid-two,
+    .branding-grid,
+    .step-indicator {
+        grid-template-columns: 1fr;
+    }
+
+    .wizard-shell,
+    .glass-panel,
+    .privacy-callout,
+    .mini-cta,
+    .feature-card,
+    .benefit-card,
+    .review-card,
+    .success-card {
+        border-radius: 20px;
+        padding: 20px;
+    }
+
+    .step-container {
+        padding: 22px;
+    }
+
+    .step-buttons,
+    .cta-band {
+        flex-direction: column;
+    }
+
+    .section-header h2,
+    .assessment-header h2 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 400px) {
+    .hero-copy h1 {
+        font-size: 30px;
+    }
+
+    .hero-lead,
+    .section-header p,
+    .assessment-header p,
+    .footer-grid p {
+        font-size: 14px;
+    }
+}

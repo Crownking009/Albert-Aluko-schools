@@ -1,0 +1,193 @@
+/* Placeholder stylesheet */
+/* =====================================================
+   CRENOVA STUDIO
+   SCHOOL ERP DISCOVERY PORTAL
+   GLOBAL DESIGN VARIABLES
+===================================================== */
+
+
+/* ===============================
+   ROOT VARIABLES
+================================ */
+
+:root {
+
+
+    /* ===============================
+       BRAND COLORS
+    ================================ */
+
+
+    --primary-color: #1B4A86;
+
+    --primary-light: #3CCAF4;
+
+    --primary-dark: #12355F;
+
+
+    --secondary-color: #3CCAF4;
+
+    --secondary-light: #A9EDFB;
+
+
+    --accent-color: #EAF9FF;
+
+
+
+    /* ===============================
+       GENERAL COLORS
+    ================================ */
+
+
+    --white: #ffffff;
+
+    --black: #111111;
+
+    --dark-text: #1A1A1A;
+
+    --gray-text: #666666;
+
+    --light-gray: #F7F7F9;
+
+    --border-color: #E5E5E5;
+
+
+
+    /* ===============================
+       BACKGROUND COLORS
+    ================================ */
+
+
+    --body-background: #FCFCFE;
+
+    --card-background: #FFFFFF;
+
+    --section-background: #F2FBFE;
+
+
+
+    /* ===============================
+       TYPOGRAPHY
+    ================================ */
+
+
+    --heading-font: "Poppins", sans-serif;
+
+    --body-font: "Inter", sans-serif;
+
+
+
+    --heading-weight-bold: 700;
+
+    --heading-weight-extra: 800;
+
+    --normal-weight: 400;
+
+    --medium-weight: 500;
+
+    --semi-bold: 600;
+
+
+
+    /* ===============================
+       FONT SIZES
+    ================================ */
+
+
+    --heading-xl: 56px;
+
+    --heading-lg: 42px;
+
+    --heading-md: 32px;
+
+    --heading-sm: 24px;
+
+
+    --text-lg: 20px;
+
+    --text-md: 16px;
+
+    --text-sm: 14px;
+
+
+
+    /* ===============================
+       BORDER RADIUS
+    ================================ */
+
+
+    --radius-sm: 8px;
+
+    --radius-md: 16px;
+
+    --radius-lg: 24px;
+
+    --radius-xl: 32px;
+
+
+
+    /* ===============================
+       SHADOWS
+    ================================ */
+
+
+    --shadow-sm:
+    0 5px 15px rgba(0,0,0,0.05);
+
+
+    --shadow-md:
+    0 10px 30px rgba(0,0,0,0.08);
+
+
+    --shadow-lg:
+    0 20px 50px rgba(27,74,134,0.12);
+
+
+
+    /* ===============================
+       SPACING SYSTEM
+    ================================ */
+
+
+    --space-xs: 8px;
+
+    --space-sm: 16px;
+
+    --space-md: 24px;
+
+    --space-lg: 40px;
+
+    --space-xl: 64px;
+
+    --space-xxl: 90px;
+
+
+
+    /* ===============================
+       TRANSITIONS
+    ================================ */
+
+
+    --transition-fast:
+    0.2s ease;
+
+
+    --transition-normal:
+    0.35s ease;
+
+
+    --transition-slow:
+    0.6s ease;
+
+
+
+    /* ===============================
+       CONTAINER
+    ================================ */
+
+
+    --container-width: 1200px;
+
+
+
+}
