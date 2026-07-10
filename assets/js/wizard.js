@@ -355,10 +355,8 @@ function persistDraft() {
         return;
     }
     try {
-        localStorage.setItem(
-            draftStorageKey,
-            JSON.stringify(window.CrenovaPortal.formData || {})
-        );
+        const { uploads, ...draftData } = window.CrenovaPortal.formData || {};
+        localStorage.setItem(draftStorageKey, JSON.stringify(draftData));
     } catch (error) {
         console.warn("Unable to persist draft", error);
     }
@@ -368,9 +366,11 @@ function restoreDraft() {
     try {
         const saved = localStorage.getItem(draftStorageKey);
         if (saved) {
+            const parsed = JSON.parse(saved);
+            delete parsed.uploads;
             window.CrenovaPortal.formData = {
                 ...(window.CrenovaPortal.formData || {}),
-                ...JSON.parse(saved)
+                ...parsed
             };
         }
     } catch (error) {
