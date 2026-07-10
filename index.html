@@ -224,7 +224,7 @@
 
                     <ol class="step-indicator" id="stepIndicator" aria-label="Discovery steps"></ol>
 
-                    <form id="discoveryForm" class="wizard-form" name="school-erp-discovery-portal" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data">
+                    <form id="discoveryForm" class="wizard-form" name="school-erp-discovery-portal" method="POST" action="/thank-you" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data">
                         <input type="hidden" name="form-name" value="school-erp-discovery-portal">
                         <input type="hidden" name="subject" value="New School ERP Discovery Portal submission">
                         <div class="visually-hidden" aria-hidden="true">
@@ -246,6 +246,12 @@
                             <textarea name="additional_notes" tabindex="-1"></textarea>
                             <textarea name="submission_summary" tabindex="-1"></textarea>
                             <input type="text" name="submitted_from" tabindex="-1">
+                            <input type="file" name="schoolLogo" tabindex="-1">
+                            <input type="file" name="reportSheet" tabindex="-1">
+                            <input type="file" name="receipt" tabindex="-1">
+                            <input type="file" name="admissionForm" tabindex="-1">
+                            <input type="file" name="prospectus" tabindex="-1">
+                            <input type="file" name="schoolBrochure" tabindex="-1">
                         </div>
                         <p class="visually-hidden">
                             <label>Do not fill this field if you are human <input name="bot-field" tabindex="-1" autocomplete="off"></label>
